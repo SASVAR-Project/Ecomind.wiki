@@ -12,6 +12,7 @@ Following, we will present the available documentation.
 - User manual
 
 ## Developer documentation
+- [Developers ‐ EcoMind installation](https://github.com/SASVAR-Project/Ecomind/wiki/Developers-‐-EcoMind-installation)
 - EcoMind architecture
 - EcoMind database
 - EcoMind continous integration and deployment
