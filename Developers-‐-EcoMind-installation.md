@@ -2,7 +2,7 @@
 
 ## Running with Python
 
-1. Clone this repository to your computer.
+1. Clone this repository: https://github.com/SASVAR-Project/Ecomind to your computer.
 
 2. Run the following command: `python manage.py runserver`
 
@@ -10,7 +10,7 @@
 
 ## Running with Docker
 
-1. Clone this repository to your computer.
+1. Clone this repository: https://github.com/SASVAR-Project/Ecomind to your computer.
 
 2. Run the following command to build the image, located at the root of the project: `sudo docker build -t ecomind-app .`
 
