@@ -1,5 +1,6 @@
 # EcoMind
-VariaMos is a modeling tool and a framework, that can be easily extended, and that allows you to define your own models.
+EcoMind is a software that allows the classification and labeling of usable solid waste. Labeling categorizes waste according to specific characteristics
+such as material, packaging color, and capacity. Labeling is used to identify the waste according to particular characteristics and thus create a dataset
 
 # EcoMind online
 You can check a demo of the EcoMind application here: [ecomind.sasvar.co](https://ecomind.sasvar.co/)
