@@ -1,5 +1,3 @@
-# Developers - EcoMind Installation
-
 ## Running with Python
 
 1. Clone this repository: https://github.com/SASVAR-Project/Ecomind to your computer.
