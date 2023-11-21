@@ -8,10 +8,10 @@ You can check a demo of the EcoMind application here: [ecomind.sasvar.co](https:
 # Available documentation
 Following, we will present the available documentation.
 
-## User documentation
-- User manual
+## Users documentation
+- Users - EcoMind manual
 
-## Developer documentation
+## Developers documentation
 - [Developers ‐ EcoMind installation](https://github.com/SASVAR-Project/Ecomind/wiki/Developers-‐-EcoMind-installation)
 - EcoMind architecture
 - EcoMind database
