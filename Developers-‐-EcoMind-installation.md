@@ -1,0 +1,25 @@
+# Developers - EcoMind Installation
+
+## Running with Python
+
+1. Clone this repository to your computer.
+
+2. Run the following command: `python manage.py runserver`
+
+3. Open **http://localhost/** route in your browser.
+
+## Running with Docker
+
+1. Clone this repository to your computer.
+
+2. Run the following command to build the image, located at the root of the project: `sudo docker build -t ecomind-app .`
+
+3. Run the following command to run the project on localhost: `sudo docker container run -d --name ecomind-docker -p 8000:8000 ecomind-app`
+
+4. Open **http://localhost:8000/** route in your browser.
+
+## Running with Docker Hub
+
+1. Run the following command to run the project on localhost: `sudo docker run -d -p 8000:8000 --name ecomind-docker danielgara/ecomind`
+
+2. Open **http://localhost:8000/** route in your browser.
