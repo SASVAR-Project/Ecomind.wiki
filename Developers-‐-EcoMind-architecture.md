@@ -16,6 +16,15 @@ EcoMind is a web application developed with the next stack of technologies:
 
 ## Server
 
-The EcoMind project is deployed in a server. The EcoMind project contains an Model-View-Template (MVT) architecture as explained following:
+The EcoMind project is deployed in a server. The EcoMind project contains two important folders at its root: (i) `EcoMind` and (ii) `web_app`.
+
+### EcoMind folder
+
+The `EcoMind` folder contains critical information about the project. Such as settings and urls. The `urls.py` file serves as a mapping mechanism that directs incoming HTTP requests (from the final users) to the appropriate `views` or other parts of the application that will respond to those requests.
+
+### web_app folder
+
+The `web_app` is the main `EcoMind` Django application. It contains all the critical logic of the system. This application defines an Model-View-Template (MVT) architecture as explained following:
 * **Models:** The `Model` layer contains the application data. Here classes such as `CustomUser`, `Product`, `Tag`, and `Activity`, among others, are defined. This layer encapsulates the data and defines how it's manipulated and accessed. Therefore, the `Model` layer connects with the SQLite database to store and retrieve information when needed.
 * **Templates:** The `Template` layer is responsible for rendering the user interface. It's where HTML, along with Django Template Language (DTL), is used to structure and display the data. Several templates are created to represent the different EcoMind sections, such as `home.html`, `store. html`, and `classify.html`, among others.
+* **Views:** The `View` layer handles the logic that processes client requests, connects with models, and passes the data to the templates to be presented to the final user. It acts as an intermediary between the Model and the Template layers. There are several EcoMind views functions to handle all this logic, such as `login`, `register`, and `create_tag`, among others.
