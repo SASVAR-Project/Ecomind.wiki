@@ -16,7 +16,7 @@ EcoMind users store a set of images in their local computers. These users use th
 
 ## Classification
 
-Once a user tags an image, that user is able to classify that image file in its corresponding can. The `Classification` table includes information about the `date`, `custom_user_id`, and `file_id`. The classification process also gives some points to the corresponding user.
+Once a user tags an image, that user is able to classify that image file in its corresponding bin. The `Classification` table includes information about the `date`, `custom_user_id`, and `file_id`. The classification process also gives some points to the corresponding user.
 
 ## Activity
 
