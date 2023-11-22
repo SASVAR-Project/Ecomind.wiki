@@ -20,7 +20,7 @@ The EcoMind project is deployed in a server. The EcoMind project contains two im
 
 ### EcoMind folder
 
-The `EcoMind` folder contains critical information about the project. Such as settings and urls. The `urls.py` file serves as a mapping mechanism that directs incoming HTTP requests (from the final users) to the appropriate `views` or other parts of the application that will respond to those requests.
+The `EcoMind` folder contains critical information about the project, such as settings and urls. The `urls.py` file serves as a mapping mechanism that directs incoming HTTP requests (from the final users) to the appropriate `views` or other parts of the application that will respond to those requests.
 
 ### web_app folder
 
