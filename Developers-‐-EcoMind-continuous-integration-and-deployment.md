@@ -2,7 +2,7 @@
 
 The next image presents the EcoMind continous integration and deployment.
 
-![image](https://github.com/SASVAR-Project/Ecomind/assets/2061370/2be306b2-bf92-49e1-9a12-b41e76ac8b95)
+![image](https://github.com/SASVAR-Project/Ecomind/assets/2061370/9357b179-6c7b-43e8-a060-a4bcb3602726)
 
 Following, each element of the previous image is described.
 
