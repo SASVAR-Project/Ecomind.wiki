@@ -22,6 +22,6 @@ The EcoMind continuous integration process is presented in the previous image. T
 ## EcoMind deployment
 
 The EcoMind deployment process is presented in the previous image. This process represents the step 5 as explained next:
-* **Step 5 (manual):** Once a new DockerHub image is created, the EcoMind developers connects to the EcoMind server (which requires to have Docker installed), and removes the old EcoMind container, and creates a new container based on the updated DockerHub image. 
+* **Step 5 (manual):** Once a new DockerHub image is created, the EcoMind developers connects to the EcoMind server (which requires to have Docker installed), removes the old EcoMind container, and creates a new container based on the updated DockerHub image. 
 
 After Step 5 is executed, users can access to the latest EcoMind version from their own browsers.
