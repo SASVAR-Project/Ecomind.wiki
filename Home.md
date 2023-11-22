@@ -15,4 +15,4 @@ Following, we will present the available documentation.
 - [Developers ‐ EcoMind installation](https://github.com/SASVAR-Project/Ecomind/wiki/Developers-‐-EcoMind-installation)
 - [Developers ‐ EcoMind database](https://github.com/SASVAR-Project/Ecomind/wiki/Developers-‐-EcoMind-database)
 - [Developers ‐ EcoMind architecture](https://github.com/SASVAR-Project/Ecomind/wiki/Developers-‐-EcoMind-architecture)
-- [Developers ‐ EcoMind continous integration and deployment](https://github.com/SASVAR-Project/Ecomind/wiki/Developers-‐-EcoMind-continuous-integration-and-deployment)
+- [Developers ‐ EcoMind continuous integration and deployment](https://github.com/SASVAR-Project/Ecomind/wiki/Developers-‐-EcoMind-continuous-integration-and-deployment)
