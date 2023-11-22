@@ -22,6 +22,10 @@ Once logged, the user can start to tag images in the `/create_tag` route. We sug
 
 * **1)** The user should upload a specific image.
 * **2)** The user should select the previous image. It should appear the name of the image followed by "- Observación". For example: `MariaWaterBottle - Observación`. If this doesn't appear, the user should use another image. You can use the next sample images in this [link](https://github.com/SASVAR-Project/Ecomind/tree/main/docs/test_images).
+* **3)** The user should select the corresponding values to the corresponding classification categories based on the uploaded image. You can refer the tagging guide in this [link](https://github.com/SASVAR-Project/Ecomind/blob/main/docs/guia_de_etiquetado.pdf).
+* **4)** Finally, the user should click "Etiquetar residuo".
+
+If the tagging process is success, some points will be added to that user.
 
 ![image](https://github.com/SASVAR-Project/Ecomind/assets/2061370/9ce1b27b-f35d-4b16-acc9-3672d0603515)
 
