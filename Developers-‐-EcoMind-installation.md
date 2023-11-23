@@ -2,9 +2,11 @@
 
 1. Clone this repository: https://github.com/SASVAR-Project/Ecomind to your computer.
 
-2. Run the following command: `python manage.py runserver`
+2. Run the following command: `pip install -r requirements.txt`
 
-3. Open **http://localhost/** route in your browser.
+3. Run the following command: `python manage.py runserver`
+
+4. Open **http://localhost/** route in your browser.
 
 ## Running with Docker
 
