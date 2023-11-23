@@ -31,6 +31,8 @@ If the tagging process is successful, some points will be added to that user.
 
 ## 3) Classification
 
+### Classification by tag
+
 Once a tag is created, the user can carry out a classification process in the `/clasify_by_tag` route. The steps are simple (refer to the next image):
 
 * **1)** The user should select a previously created tag.
@@ -39,6 +41,15 @@ Once a tag is created, the user can carry out a classification process in the `/
 ![image](https://github.com/SASVAR-Project/Ecomind/assets/2061370/d30d3cdf-4825-4c87-966d-64a9c301eb8e)
 
 If the classification process is successful, it will show in which specific bin that product should be disposed, therefore, some points will be added to that user.
+
+### Classification by form
+
+Alternatively, the user can carry out a manual classification process in the `/clasify_by_form` route. The steps are simple (refer to the next image):
+
+* **1)** The user should complete the form by selecting the respective values that applies to a specific waste.
+* **2)** Finally, the user should click "Clasificar residuo".
+
+![image](https://github.com/SASVAR-Project/Ecomind/assets/2061370/888a06c9-a67d-4d05-8fba-6e63af117f96)
 
 ## 4) Check my activity
 
