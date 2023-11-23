@@ -25,7 +25,7 @@ Once logged, the user can start to tag images in the `/create_tag` route. We sug
 * **3)** The user should select the corresponding values to the corresponding classification categories based on the uploaded image. You can refer the tagging guide in this [link](https://github.com/SASVAR-Project/Ecomind/blob/main/docs/guia_de_etiquetado.pdf).
 * **4)** Finally, the user should click "Etiquetar residuo".
 
-If the tagging process is success, some points will be added to that user.
+If the tagging process is successful, some points will be added to that user.
 
 ![image](https://github.com/SASVAR-Project/Ecomind/assets/2061370/9ce1b27b-f35d-4b16-acc9-3672d0603515)
 
@@ -38,7 +38,7 @@ Once a tag is created, the user can carry out a classification process in the `/
 
 ![image](https://github.com/SASVAR-Project/Ecomind/assets/2061370/d30d3cdf-4825-4c87-966d-64a9c301eb8e)
 
-If the classification process is success, it will show in which specific bin that product should be disposed, therefore, some points will be added to that user.
+If the classification process is successful, it will show in which specific bin that product should be disposed, therefore, some points will be added to that user.
 
 ## 4) Check my activity
 
