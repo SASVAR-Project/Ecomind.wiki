@@ -2,17 +2,19 @@
 
 1. Clone this repository: https://github.com/SASVAR-Project/Ecomind to your computer.
 
+2. Located at the root of the project, move to the `src` directory with the following command: `cd src`
+
 2. Run the following command: `pip install -r requirements.txt`
 
 3. Run the following command: `python manage.py runserver`
 
-4. Open **http://localhost/** route in your browser.
+4. Open **http://localhost:8000/** route in your browser.
 
 ## Running with Docker
 
 1. Clone this repository: https://github.com/SASVAR-Project/Ecomind to your computer.
 
-2. Run the following command to build the image, located at the root of the project: `sudo docker build -t ecomind-app .`
+2. Run the following command to build the image, located at the root of the project: `sudo docker build -f ./src/Dockerfile ./src -t ecomind-app`
 
 3. Run the following command to run the project on localhost: `sudo docker container run -d --name ecomind-docker -p 8000:8000 ecomind-app`
 
