@@ -4,11 +4,11 @@
 
 2. Located at the root of the project, move to the `src` directory with the following command: `cd src`
 
-2. Run the following command: `pip install -r requirements.txt`
+3. Run the following command: `pip install -r requirements.txt`
 
-3. Run the following command: `python manage.py runserver`
+4. Run the following command: `python manage.py runserver`
 
-4. Open **http://localhost:8000/** route in your browser.
+5. Open **http://localhost:8000/** route in your browser.
 
 ## Running with Docker
 
